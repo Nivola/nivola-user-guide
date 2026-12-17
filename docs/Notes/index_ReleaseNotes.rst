@@ -1613,6 +1613,35 @@ Service Portal 1.8.0 (2020-04-10)
 **Cloud Management Platform**
 *****************************
 
+CMP Nivola 1.18.14 - patch (2026-12-16)
+---------------------------------------
+
+*New features*
+
+- BucketaaS: gestione della lifecycle policy per i bucket
+
+- BucketaaS: creazione di una dashboard Grafana per la visualizzazione dello stato del tenant e dei bucket 
+
+
+*Improvement*
+
+- vm set flavor: update definition and flavor after resource task execution, improved error message in case of flavor not configured for site
+
+- refactoring for Veeam API version 1.2-rev0
+
+- BucketaaS: aggiunta informazione sulla quota di spazio (valore assoluto e percentuale) occupata dal tenant
+
+
+*Bug fixing*
+
+- fix DBaaS delete: action_setup_nfsbcklogici_delete do nothing if physical server is None
+
+- fix revision images
+
+- STaaS: aggiunto parametro "p_volume_type" alle extra vars da passare al playbook per fixare errore nel mount di un volume dp
+
+|
+
 CMP Nivola 1.18.13 - patch (2026-11-19)
 ---------------------------------------
 
